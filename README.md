@@ -2,7 +2,7 @@
 
 A simple starter project.
 
-## Geting Started
+## Getting Started
 
 Clone the repo and run the script:
 
